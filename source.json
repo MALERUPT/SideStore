@@ -1,0 +1,8 @@
+{
+  "$schema": "https://github.com/SideStore/sidestore-source-types/raw/main/schema.json",
+  "name": "MALÉRUPT",
+  "identifier": "com.malerupt.source",
+  "sourceURL": "https://raw.githubusercontent.com/MALERUPT/SideStore/main/source.json",
+  "apps": [],
+  "news": []
+}
