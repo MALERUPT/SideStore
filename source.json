@@ -1,8 +1,32 @@
 {
-  "$schema": "https://github.com/SideStore/sidestore-source-types/raw/main/schema.json",
   "name": "MALÉRUPT",
   "identifier": "com.malerupt.source",
   "sourceURL": "https://raw.githubusercontent.com/MALERUPT/SideStore/main/source.json",
-  "apps": [],
+  "apps": [
+    {
+      "name": "Schedule",
+      "bundleIdentifier": "com.malerupt.Schedule",
+      "developerName": "MALÉRUPT",
+      "subtitle": "Твоё расписание всегда под рукой. / Your class schedule, always at hand.",
+      "localizedDescription": "Schedule — удобное расписание занятий для студентов ОПОУ «КГПК».\n\nОсновные возможности:\n• Просмотр расписания занятий.\n• Офлайн-доступ к расписанию.\n• Интеграция с системным календарём.\n• Удобный интерфейс для iPhone и iPad.\n\n---\n\nSchedule is a convenient class timetable for students of KGPK.\n\nKey features:\n• View your class schedule.\n• Access your timetable offline.\n• Integration with the system calendar.\n• A convenient interface for iPhone and iPad.",
+      "iconURL": "https://raw.githubusercontent.com/MALERUPT/SideStore/main/icons/SCHEDULE_ICON.png",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/MALERUPT/SideStore/main/screenshots/Schedule/Schedule_Preview_1.png",
+        "https://raw.githubusercontent.com/MALERUPT/SideStore/main/screenshots/Schedule/Schedule_Preview_2.png",
+        "https://raw.githubusercontent.com/MALERUPT/SideStore/main/screenshots/Schedule/Schedule_Preview_3.png",
+        "https://raw.githubusercontent.com/MALERUPT/SideStore/main/screenshots/Schedule/Schedule_Preview_4.png",
+        "https://raw.githubusercontent.com/MALERUPT/SideStore/main/screenshots/Schedule/Schedule_Preview_5.png"
+      ],
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-11-29T00:00:00Z",
+          "downloadURL": "https://raw.githubusercontent.com/MALERUPT/SideStore/main/apps/Schedule/Schedule.ipa",
+          "size": 7653021,
+          "minOSVersion": "26.0"
+        }
+      ]
+    }
+  ],
   "news": []
 }
